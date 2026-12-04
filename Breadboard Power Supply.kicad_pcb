@@ -130,7 +130,7 @@
 	(footprint "ale:TerminalBlock_bornier-2_P5.08mm"
 		(layer "F.Cu")
 		(uuid "0031dd6a-f196-4e78-87ae-ea009ba7e292")
-		(at 131.235 82.025)
+		(at 55.86 41.55)
 		(descr "simple 2-pin terminal block, pitch 5.08mm, revamped version of bornier2")
 		(tags "terminal block bornier2")
 		(property "Reference" "J2"
@@ -389,15 +389,16 @@
 		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "048b644a-41fa-4013-b6ba-d302e1656fec")
-		(at 130.295 107.565)
+		(at 66.05 80.025)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J4"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
-			(uuid "64eac746-e40e-49ff-9ced-4627b57fff90")
+			(uuid "d0d412bc-0c94-4df5-b41f-7da694486725")
 			(effects
 				(font
 					(size 1 1)
@@ -408,7 +409,7 @@
 		(property "Value" "Conn_01x02_Pin"
 			(at 0 4.92 0)
 			(layer "F.Fab")
-			(uuid "46346ad2-01f3-40e8-93dc-53cd4124d477")
+			(uuid "efc944be-d3ac-4218-8197-b93b878a44d0")
 			(effects
 				(font
 					(size 1 1)
@@ -420,7 +421,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b4a55ea6-cb6c-4463-ae72-872f570c47c5")
+			(uuid "c5484c2d-6f6f-40cd-92f0-857aa228c6b0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -431,7 +432,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f448cd1-a8ab-4d17-86cf-959c55c1f5e6")
+			(uuid "dfaec52d-bbaa-4e65-b719-18107b8588ef")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3109,7 +3110,7 @@
 	(footprint "ale:TerminalBlock_bornier-2_P5.08mm"
 		(layer "F.Cu")
 		(uuid "c2ae486d-d8ea-49d1-a3ba-20201758ea62")
-		(at 131.235 91.075)
+		(at 55.86 80.4)
 		(descr "simple 2-pin terminal block, pitch 5.08mm, revamped version of bornier2")
 		(tags "terminal block bornier2")
 		(property "Reference" "J3"
@@ -3368,9 +3369,10 @@
 		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c4600999-a893-4095-8624-da132c1a06c8")
-		(at 134.885 107.565)
+		(at 66.04 39.365)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J5"
@@ -4026,6 +4028,17 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start 33 37)
+		(end 68.5 85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "d880b08c-93ee-4e98-8cf6-0a6cc6c856e9")
 	)
 	(embedded_fonts no)
 )
